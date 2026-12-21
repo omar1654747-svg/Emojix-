@@ -23,6 +23,6 @@ The Bot is provided "as is", without warranties. To the extent permitted by law,
 We may update these Terms and will change the date above. Continued use means you accept the update.
 
 ## 7. Contact
-[CONTACT EMAIL]
+[givvty74@gmail.com]
 
 Emojix is not affiliated with or endorsed by Discord Inc.

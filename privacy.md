@@ -24,4 +24,4 @@ You can ask to see or delete your stored data by contacting us. You can change y
 We may update this policy and will change the date above.
 
 ## Contact
-[CONTACT EMAIL]
+[givvty74@gmail.com]
